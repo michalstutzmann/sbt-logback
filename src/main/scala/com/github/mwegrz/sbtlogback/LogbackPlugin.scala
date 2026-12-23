@@ -28,6 +28,7 @@ object LogbackPlugin extends AutoPlugin {
       ExclusionRule("commons-logging", "commons-logging"),
       ExclusionRule("log4j", "log4j"),
       ExclusionRule("org.slf4j", "slf4j-log4j12"),
+      ExclusionRule("org.slf4j", "slf4j-reload4j"),
       ExclusionRule("org.slf4j", "slf4j-jcl"),
       ExclusionRule("org.slf4j", "slf4j-jul")
     )

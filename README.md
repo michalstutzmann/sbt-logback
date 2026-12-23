@@ -16,6 +16,7 @@ When you enable `LogbackPlugin` on a project, it:
   - `commons-logging:commons-logging`
   - `log4j:log4j`
   - `org.slf4j:slf4j-log4j12`
+  - `org.slf4j:slf4j-reload4j`
   - `org.slf4j:slf4j-jcl`
   - `org.slf4j:slf4j-jul`
 
@@ -40,8 +41,8 @@ Enable it in `build.sbt` and set the SLF4J and Logback versions. Neither setting
 lazy val root = (project in file("."))
   .enablePlugins(LogbackPlugin)
   .settings(
-    slf4jVersion := "2.0.17",
-    logbackVersion := "1.5.18"
+    slf4jVersion := "2.0.20",
+    logbackVersion := "1.6.10"
   )
 ```
 
